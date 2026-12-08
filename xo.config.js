@@ -15,6 +15,7 @@ const xoConfig = [
 			'@typescript-eslint/switch-exhaustiveness-check': 'off',
 			// `obj`/`prev` etc. are conventional here.
 			'unicorn/prevent-abbreviations': 'off',
+			'unicorn/name-replacements': 'off',
 			// Escape-definition strings read clearer with explicit backslashes.
 			'unicorn/prefer-string-raw': 'off',
 			// The reducer and visible-row builders are flat switch/loop bodies;
