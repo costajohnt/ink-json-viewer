@@ -48,9 +48,9 @@ export function JsonViewer({
 		() => state.visibleRows.filter(r => r.kind === 'node').length,
 		[state.visibleRows],
 	);
-	const containerLabel = rootLabel !== undefined && rootLabel !== ''
-		? `${rootLabel} JSON viewer, ${totalNodes} items`
-		: `JSON viewer, ${totalNodes} items`;
+	const containerLabel = rootLabel === undefined || rootLabel === ''
+		? `JSON viewer, ${totalNodes} items`
+		: `${rootLabel} JSON viewer, ${totalNodes} items`;
 
 	return (
 		// Ink's own aria-role prop, not a DOM ARIA attribute.
