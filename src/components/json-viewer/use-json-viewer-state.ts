@@ -593,7 +593,7 @@ export function useJsonViewerState(props: {
 	maxHeight: number;
 	sortKeys: boolean;
 	showRootBraces: boolean;
-	rootLabel?: string;
+	rootLabel?: string | undefined;
 	maxStringLength: number;
 }): JsonViewerState {
 	const flattenOptions: FlattenOptions = useMemo(

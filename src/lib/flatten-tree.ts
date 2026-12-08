@@ -8,7 +8,7 @@ const expandableTypes = new Set(['object', 'array', 'map', 'set']);
 
 export type FlattenOptions = {
 	sortKeys?: boolean;
-	rootLabel?: string;
+	rootLabel?: string | undefined;
 };
 
 /**
@@ -202,7 +202,7 @@ export function flattenTree(data: unknown, options: FlattenOptions = {}): JsonNo
 		value: unknown,
 		key: string | number | undefined,
 		depth: number,
-		placement: {parentId: string | undefined; id: string; keyLabel?: string},
+		placement: {parentId: string | undefined; id: string; keyLabel?: string | undefined},
 	): void {
 		const {parentId, id, keyLabel} = placement;
 		const type = detectType(value);

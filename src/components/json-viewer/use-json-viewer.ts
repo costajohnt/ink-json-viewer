@@ -8,7 +8,7 @@ export function useJsonViewer({
 }: {
 	state: JsonViewerState;
 	isActive: boolean;
-	onSelect?: (path: string, value: unknown) => void;
+	onSelect?: ((path: string, value: unknown) => void) | undefined;
 }): void {
 	useInput(
 		(input, key) => {
